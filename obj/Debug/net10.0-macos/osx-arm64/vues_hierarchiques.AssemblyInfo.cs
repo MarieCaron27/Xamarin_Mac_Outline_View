@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("vues_hierarchiques")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+87c7aaa2e0a843a692458737ccfd6dc4c75cd255")]
 [assembly: System.Reflection.AssemblyProductAttribute("vues_hierarchiques")]
 [assembly: System.Reflection.AssemblyTitleAttribute("vues_hierarchiques")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

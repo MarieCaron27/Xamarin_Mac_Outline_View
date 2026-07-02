@@ -32,6 +32,10 @@
 		<data>
 		vO/gVYVVkU1zHBaxd4xJ53/ga5k=
 		</data>
+		<key>Resources/test3.jpeg</key>
+		<data>
+		qTIDj+3Uftsi77dNvJL2hbnh8h8=
+		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
@@ -1355,14 +1359,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tYFtigFrNjhxmlvbWG60x99HYCwqo8kYyFyvH/gIQzo=
+			mMH0rcNTZiCufOSSQQ6n/dGXWFNVuelcIJyI4C9drZI=
 			</data>
 		</dict>
 		<key>MonoBundle/vues_hierarchiques.pdb</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WYVaV8uv5fnvUygD/hLMc7y9MY/Gb2wbjQbUiN9HWco=
+			DT7nlFnmBeHvj4WF76Mh0f+ggLz2s24lS6NtBPA4XM8=
 			</data>
 		</dict>
 		<key>Resources/AppIcon.icns</key>
@@ -1412,6 +1416,13 @@
 			<key>hash2</key>
 			<data>
 			l3BKiWC0+szu9UOXoI+10KRWJHw2JzWSFaoqJ98iZWw=
+			</data>
+		</dict>
+		<key>Resources/test3.jpeg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			BlD27xbY0kU/AfkLME12imbSK1dAWycktD5+AVNGbss=
 			</data>
 		</dict>
 	</dict>

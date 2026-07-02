@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - /Users/marie/RiderProjects/vues_hierarchiques/vues_hierarchiques/bin/Debug/net10.0-macos/osx-arm64/vues_hierarchiques.app/Contents/MonoBundle/libclrjit.dylib
